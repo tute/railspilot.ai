@@ -2,6 +2,7 @@
 <html lang="es-AR">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>Lucía atiende el WhatsApp de tu inmobiliaria · RailsPilot</title>
 <meta name="description" content="¿Qué pasa cuando alguien pregunta por una propiedad un sábado? Lucía puede enviar fotos, informar precios y explicar los requisitos de tu inmobiliaria.">
 <link rel="canonical" href="https://www.railspilot.ai/case_studies/lucia/">
@@ -81,6 +82,20 @@ footer b {font-family:"JetBrains Mono",Menlo,monospace}
  .notice {padding:18px}
  .faq {margin:34px 0 26px}
 
+}
+@media screen and (prefers-color-scheme:dark) {
+ body,.highlight,.row b,footer a {color:#ebe7e0}
+ body {background:#181a26}
+ .note,footer,.tag,time,.day {color:#a9b0c0}
+ .notice,tbody tr:last-child {background:#3a2b22}
+ .row,th,td,.faq dt {border-color:#383b4f}
+ footer {border-color:#ebe7e0}
+ .tag {border-color:#4a4f66}
+ .chat:last-child .tag {color:#ff9a72}
+ .chat p,thead {background:#262939}
+ .chat .reply {background:#1f2232;border-color:#454a63}
+ .night::before {border-color:#5e6680}
+ .monday {background:#262939;border:1px solid #454a63}
 }
 @page {size:A4;margin:0}
 @media print {
